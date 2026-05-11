@@ -1,0 +1,8 @@
+{
+  "name": "Aurelian Bengal Estates",
+  "description": "Premium real estate services in West Bengal, specializing in luxury residences across Kolkata and Durgapur.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}

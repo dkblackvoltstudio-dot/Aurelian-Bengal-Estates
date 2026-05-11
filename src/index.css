@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Playfair Display', serif;
+
+  --color-navy: #0A192F;
+  --color-navy-light: #1A2B42;
+  --color-gold: #C5A059;
+  --color-charcoal: #333333;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-navy text-white;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer utilities {
+  .gold-text {
+    color: #C5A059;
+  }
+
+  .gold-bg {
+    background-color: #C5A059;
+  }
+
+  .gold-border {
+    border-color: #C5A059;
+  }
+}
+
+.nav-glass {
+  background: rgba(10, 25, 47, 0.8);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+}
+
+.hero-gradient {
+  background: linear-gradient(rgba(10, 25, 47, 0.6), #0A192F), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=2000') center/cover;
+}
+
+.listing-card {
+  background: rgba(26, 43, 66, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  @apply transition-all duration-300;
+}
+
+.listing-card:hover {
+  @apply border-gold/30 bg-gold/5 scale-[1.02];
+}
+
+.nav-link {
+  @apply text-white/70 hover:text-gold transition-colors duration-300 uppercase text-xs tracking-widest font-semibold;
+}
+
+.btn-primary {
+  @apply bg-gold text-navy px-8 py-3 rounded-none hover:bg-gold/90 transition-all duration-300 font-bold uppercase text-xs tracking-widest;
+}
+
+.btn-gold {
+  @apply bg-gold text-navy px-8 py-3 rounded-full hover:bg-gold/90 transition-all duration-300 font-bold uppercase text-xs tracking-widest;
+}
+
+.btn-outline {
+  @apply border border-gold text-gold px-8 py-3 rounded-none hover:bg-gold hover:text-navy transition-all duration-300 font-bold uppercase text-xs tracking-widest;
+}
